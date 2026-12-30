@@ -1,0 +1,170 @@
+<html>
+<link rel="stylesheet" href="style.css">
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Appalachian Roots Landscaping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<<header>
+		<a href="index.html">
+			<img src="images/banner.webp"
+				alt="Appalachian Roots Landscaping - Rooted in Nature. Designed to Thrive."
+				class="header-banner">
+		</a>
+	</header>
+
+<nav>
+    <button class="menu-toggle" aria-controls="nav-links"
+    aria-expanded="false">
+        &#9776; Menu
+    </button>
+
+    <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main>
+	<section class="page-intro">
+		<h2>Our Gallery</h2>
+
+		<p class="subtitle">
+			Inspired by nature. Created with care.
+		</p>
+
+		<p>Explore the beauty and possibilities of
+		Appalachian landscaping, from colorful native
+		gardens to peaceful outdoor living spaces.</p>
+
+	</section>
+	<div class="gallery-filters">
+
+		<button class="filter-button active"
+			data-filter="all">All</button>
+
+		<button class="filter-button"
+			data-filter="native">Native Gardens</button>
+
+		<button class="filter-button"
+			data-filter="residential">Residential</button>
+
+		<button class="filter-button"
+			data-filter="outdoor">Outdoor Living</button>
+
+		<button class="filter-button"
+			data-filter="restoration">Restoration</button>
+
+	</div>
+	<section class="gallery-grid">
+
+		<div class="gallery-item" data-category="native">
+			<img src="images/wildflower-garden.webp"
+				alt="Native Wildflower Garden">
+		</div>
+
+		<div class="gallery-item" data-category="residential">
+			<img src="images/residential-garden.webp"
+				alt="Residential Garden Design">
+		</div>
+
+		<div class="gallery-item" data-category="outdoor">
+			<img src="images/stone-patio.webp"
+				alt="Natural Stone Patio">
+		</div>
+
+		<div class="gallery-item" data-category="restoration">
+			<img src="images/restored-meadow.webp"
+				alt="Restored Native Meadow">
+		</div>
+
+		<div class="gallery-item" data-category="native">
+			<img src="images/terraced-garden.webp"
+				alt="Terraced Native Garden">
+		</div>
+
+		<div class="gallery-item" data-category="residential">
+			<img src="images/driveway-landscaping.webp"
+				alt="Driveway Landscaping">
+		</div>
+
+		<div class="gallery-item" data-category="outdoor">
+			<img src="images/garden-pathway.webp"
+				alt="Natural Stone Garden Pathway">
+		</div>
+
+		<div class="gallery-item" data-category="restoration">
+			<img src="images/habitat-restoration.webp"
+				alt="Restored Creek Bank">
+		</div>
+
+		<div class="gallery-item" data-category="native">
+			<img src="images/woodland-garden.webp"
+				alt="Native Woodland Garden">
+		</div>
+
+		<div class="gallery-item" data-category="residential">
+			<img src="images/tree-shrub-planting.webp"
+				alt="Tree and Shrub Landscaping">
+		</div>
+
+		<div class="gallery-item" data-category="outdoor">
+			<img src="images/outdoor-seating.webp"
+				alt="Outdoor Fire Pit and Seating Area">
+		</div>
+
+		<div class="gallery-item" data-category="restoration">
+			<img src="images/rain-garden.webp"
+				alt="Native Rain Garden">
+		</div>
+
+	</section>
+	
+	<p class="image-note">
+		AI-generated landscaping imagery for illustrative purposes.
+	</p>
+</main>
+
+<dialog class="lightbox" id="lightbox"
+    aria-label="Enlarged gallery photograph">
+
+    <button class="lightbox-close"
+        aria-label="Close photograph">&times;</button>
+
+    <button class="lightbox-prev"
+        aria-label="Previous photograph">&#10094;</button>
+
+    <div class="lightbox-content">
+        <img id="lightbox-image" alt="">
+        <p id="lightbox-caption"></p>
+        <p id="lightbox-counter"></p>
+    </div>
+
+    <button class="lightbox-next"
+        aria-label="Next photograph">&#10095;</button>
+
+</dialog>
+
+<footer>
+    <p>&copy; 2027 Appalachian Roots Landscaping</p>
+    <p class="portfolio-note">
+        Fictional business website created by Precision by Bek
+        as a web design portfolio project.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
